@@ -20,3 +20,20 @@
   }, { rootMargin: '0px 0px -8% 0px' });
   els.forEach(function (e) { io.observe(e); });
 })();
+// ラインナップの絞り込み
+(function () {
+  var chips = document.querySelectorAll('.chip[data-f]');
+  if (!chips.length) return;
+  var cards = document.querySelectorAll('.p-card');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var f = c.getAttribute('data-f');
+      chips.forEach(function (x) { x.classList.toggle('is-on', x === c); });
+      cards.forEach(function (k) {
+        var show = f === 'all' || k.getAttribute('data-c') === f;
+        k.classList.toggle('is-hidden', !show);
+        if (show) k.classList.add('in');
+      });
+    });
+  });
+})();
