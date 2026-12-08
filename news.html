@@ -1,114 +1,134 @@
 <!DOCTYPE html>
+
 <html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<head><script>
+(function(){try{
+var K='nsm-lang',M={'ja':'','zh-cn':'zh-cn/','zh-tw':'zh-tw/','en':'en/','ko':'ko/'};
+var p=location.pathname.split('/').pop()||'index.html';
+function go(l){if(l&&l!=='ja'&&M[l]){location.replace(M[l]+p+location.search+location.hash);return true}return false}
+var s=null;try{s=localStorage.getItem(K)}catch(e){}
+if(s){go(s);return}
+if(sessionStorage.getItem('nsm-detected'))return;
+sessionStorage.setItem('nsm-detected','1');
+function fl(t){t=(t||'').toLowerCase();
+ if(t.indexOf('ja')===0)return'ja';if(t.indexOf('ko')===0)return'ko';
+ if(t.indexOf('zh')===0)return /hant|tw|hk|mo/.test(t)?'zh-tw':'zh-cn';
+ if(t.indexOf('en')===0)return'en';return null}
+var ls=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language];
+var l=fl(ls[0]);if(l){go(l);return}
+var C={JP:'ja',CN:'zh-cn',SG:'zh-cn',TW:'zh-tw',HK:'zh-tw',MO:'zh-tw',KR:'ko'};
+var ctl=window.AbortController?new AbortController():null;if(ctl)setTimeout(function(){ctl.abort()},2500);
+fetch('https://get.geojs.io/v1/ip/country.json',{cache:'no-store',signal:ctl?ctl.signal:undefined})
+ .then(function(r){return r.json()}).then(function(d){go(C[(d&&d.country)||'']||'en')}).catch(function(){});
+}catch(e){}})();
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>ニュース | 「盗月」窃月瓷坊</title>
-<meta name="description" content="「盗月」窃月瓷坊のイベント参加情報・新作情報。">
-<meta name="theme-color" content="#F6F4EE">
-<link rel="canonical" href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/news.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="「盗月」窃月瓷坊">
-<meta property="og:title" content="ニュース | 「盗月」窃月瓷坊">
-<meta property="og:description" content="「盗月」窃月瓷坊のイベント参加情報・新作情報。">
-<meta property="og:image" content="https://nusumitsukishinoya.github.io/nusumitsukishinoya/assets/img/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@nusumitsuki">
-<link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261209a">
-</head>
+<meta content="「盗月」窃月瓷坊のイベント参加情報・新作情報。" name="description"/>
+<meta content="#F6F4EE" name="theme-color"/>
+<link href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/news.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="「盗月」窃月瓷坊" property="og:site_name"/>
+<meta content="ニュース | 「盗月」窃月瓷坊" property="og:title"/>
+<meta content="「盗月」窃月瓷坊のイベント参加情報・新作情報。" property="og:description"/>
+<meta content="https://nusumitsukishinoya.github.io/nusumitsukishinoya/assets/img/og.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@nusumitsuki" name="twitter:site"/>
+<link href="assets/img/favicon.png" rel="icon" type="image/png"/>
+<link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="assets/site.css?v=20261209b" rel="stylesheet"/>
+<link href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/news.html" hreflang="ja" rel="alternate"/><link href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/zh-cn/news.html" hreflang="zh-CN" rel="alternate"/><link href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/zh-tw/news.html" hreflang="zh-TW" rel="alternate"/><link href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/en/news.html" hreflang="en" rel="alternate"/><link href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/ko/news.html" hreflang="ko" rel="alternate"/><link href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/news.html" hreflang="x-default" rel="alternate"/><meta content="ja_JP" property="og:locale"/></head>
 <body>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html">
-      <img src="assets/img/logo.webp" alt="" width="42" height="42">
-      <span class="brand-name">「盗月」窃月瓷坊<small>nusumitsukishinoya</small></span>
-    </a>
-    <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
-    <nav class="nav" id="site-nav">
-      <a href="index.html">ホーム</a>
-      <a href="syoukai.html">工芸紹介</a>
-      <a href="lineup.html">ラインナップ</a>
-      <a href="news.html" aria-current="page">ニュース</a>
-      <a href="about.html">私たちについて</a>
-      <a class="nav-cta" href="odermade.html">オーダーメイド相談</a>
-    </nav>
-  </div>
+<div class="wrap">
+<a class="brand" href="index.html">
+<img alt="" height="42" src="assets/img/logo.webp" width="42"/>
+<span class="brand-name">「盗月」窃月瓷坊<small>nusumitsukishinoya</small></span>
+</a><details class="lang-switch"><summary aria-label="Language"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16ZM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8Zm4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6ZM16.3 14a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4h-3.4Z"></path></svg><span>日本語</span></summary><div class="lang-menu"><a aria-current="true" data-lang="ja" href="news.html" hreflang="ja" lang="ja">日本語</a><a data-lang="zh-cn" href="zh-cn/news.html" hreflang="zh-CN" lang="zh-CN">简体中文</a><a data-lang="zh-tw" href="zh-tw/news.html" hreflang="zh-TW" lang="zh-TW">繁體中文</a><a data-lang="en" href="en/news.html" hreflang="en" lang="en">English</a><a data-lang="ko" href="ko/news.html" hreflang="ko" lang="ko">한국어</a></div></details>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="メニュー" class="nav-toggle"><span></span><span></span><span></span></button>
+<nav class="nav" id="site-nav">
+<a href="index.html">ホーム</a>
+<a href="syoukai.html">工芸紹介</a>
+<a href="lineup.html">ラインナップ</a>
+<a aria-current="page" href="news.html">ニュース</a>
+<a href="about.html">私たちについて</a>
+<a class="nav-cta" href="odermade.html">オーダーメイド相談</a>
+</nav>
+</div>
 </header>
-
 <main>
-  <section class="page-hero seigaiha">
-    <div class="wrap">
-      <p class="eyebrow">News</p>
-      <h1>ニュース</h1>
-      <p>イベント参加情報と新作のお知らせ。最新情報は <a href="https://x.com/nusumitsuki" target="_blank" rel="noopener">X（@nusumitsuki）</a> でも発信しています。</p>
-    </div>
-  </section>
-  <section class="section" style="padding-top:64px">
-    <div class="wrap">
-      <div class="news-list">
-      <article class="news-item reveal">
-        <div class="news-meta"><time class="news-date">2026.12.08</time><span class="tag tag-info">新作予告</span></div>
-        <div><h3>新作・玲瓏マグカップ（フランドール）を開発中です</h3><p>フランドール・スカーレットをモチーフにした玲瓏陶磁器のマグカップを制作しています。まだ完成ではなく、試作と改良を重ねている段階です。続報をお待ちください！</p></div>
-      </article>
-      <article class="news-item reveal">
-        <div class="news-meta"><time class="news-date">2026.12.08</time><span class="tag tag-plan">参加予定</span></div>
-        <div><h3>コミックマーケット109に参加します！</h3><p>冬コミ2日目、12月30日（水）に東京ビッグサイトでお待ちしています。ぜひ遊びに来てください！</p><span class="space">12/30（水） 東7ホール F-35a</span></div>
-      </article>
-      <article class="news-item reveal">
-        <div class="news-meta"><time class="news-date">2026.12.08</time><span class="tag tag-apply">サークル申込</span></div>
-        <div><h3>第二十四回 博麗神社例大祭にサークル申込しました</h3><p>来春の例大祭にも申込みました。当落が分かり次第お知らせします。</p></div>
-      </article>
-      <article class="news-item reveal">
-        <div class="news-meta"><time class="news-date">2026.10.11</time><span class="tag tag-report">参加報告</span></div>
-        <div><h3>東方紅楼夢 第22回に参加しました</h3><p>インテックス大阪で開催された東方紅楼夢に参加しました。大阪で遊びに来てくださった皆さま、ありがとうございました！</p><span class="space">スペース 6D / O-10a</span></div>
-      </article>
-      <article class="news-item reveal">
-        <div class="news-meta"><time class="news-date">2026.10.04</time><span class="tag tag-report">参加報告</span></div>
-        <div><h3>第十三回 博麗神社秋季例大祭に参加しました</h3><p>東京ビッグサイトで開催された秋季例大祭に参加しました。お立ち寄りいただいた皆さま、ありがとうございました！</p></div>
-      </article>
-      <article class="news-item reveal">
-        <div class="news-meta"><time class="news-date">2026.08.30</time><span class="tag tag-report">参加報告</span></div>
-        <div><h3>博麗神社例大祭 出張版 in 秩父に参加しました</h3><p>新作の玲瓏皿もご用意していました。遊びに来てくださった皆さま、ありがとうございました！</p></div>
-      </article>
-      <article class="news-item reveal">
-        <div class="news-meta"><time class="news-date">2026.05.04</time><span class="tag tag-report">参加報告</span></div>
-        <div><h3>第二十三回 博麗神社例大祭（春）に参加しました</h3><p>盗月窃月瓷坊として初参加となる博麗神社例大祭に参加いたしました。ご愛顧いただき、誠にありがとうございました。</p></div>
-      </article>
-      </div>
-    </div>
-  </section>
-  <section class="section seigaiha">
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">History</p><h2 class="section-title">活動の歩み</h2></div></div>
-      <ol class="timeline">
-        <li class="done reveal"><div class="when">2026.05.04<small>東京ビッグサイト</small></div><div class="what"><h4>第二十三回 博麗神社例大祭</h4><p>サークルとして初参加</p></div></li>
-        <li class="done reveal"><div class="when">2026.08.30<small>秩父</small></div><div class="what"><h4>博麗神社例大祭 出張版 in 秩父</h4><p>新作・玲瓏皿を頒布</p></div></li>
-        <li class="done reveal"><div class="when">2026.10.04<small>東京ビッグサイト</small></div><div class="what"><h4>第十三回 博麗神社秋季例大祭</h4></div></li>
-        <li class="done reveal"><div class="when">2026.10.11<small>インテックス大阪</small></div><div class="what"><h4>東方紅楼夢 第22回</h4><p>スペース 6D / O-10a</p></div></li>
-        <li class="upcoming reveal"><div class="when">2026.12.30<small>東京ビッグサイト</small></div><div class="what"><span class="tag tag-plan status">予定</span><h4>コミックマーケット109</h4><p>水曜日 東7ホール F-35a</p></div></li>
-        <li class="upcoming reveal"><div class="when">2027 春</div><div class="what"><span class="tag tag-plan status">予定</span><h4>第二十四回 博麗神社例大祭</h4><p>サークル申込済み</p></div></li>
-      </ol>
-    </div>
-  </section>
+<section class="page-hero seigaiha">
+<div class="wrap">
+<p class="eyebrow">News</p>
+<h1>ニュース</h1>
+<p>イベント参加情報と新作のお知らせ。最新情報は <a href="https://x.com/nusumitsuki" rel="noopener" target="_blank">X（@nusumitsuki）</a> でも発信しています。</p>
+</div>
+</section>
+<section class="section" style="padding-top:64px">
+<div class="wrap">
+<div class="news-list">
+<article class="news-item reveal">
+<div class="news-meta"><time class="news-date">2026.12.08</time><span class="tag tag-info">新作予告</span></div>
+<div><h3>新作・玲瓏マグカップ（フランドール）を開発中です</h3><p>フランドール・スカーレットをモチーフにした玲瓏陶磁器のマグカップを制作しています。まだ完成ではなく、試作と改良を重ねている段階です。続報をお待ちください！</p></div>
+</article>
+<article class="news-item reveal">
+<div class="news-meta"><time class="news-date">2026.12.08</time><span class="tag tag-plan">参加予定</span></div>
+<div><h3>コミックマーケット109に参加します！</h3><p>冬コミ2日目、12月30日（水）に東京ビッグサイトでお待ちしています。ぜひ遊びに来てください！</p><span class="space">12/30（水） 東7ホール F-35a</span></div>
+</article>
+<article class="news-item reveal">
+<div class="news-meta"><time class="news-date">2026.12.08</time><span class="tag tag-apply">サークル申込</span></div>
+<div><h3>第二十四回 博麗神社例大祭にサークル申込しました</h3><p>来春の例大祭にも申込みました。当落が分かり次第お知らせします。</p></div>
+</article>
+<article class="news-item reveal">
+<div class="news-meta"><time class="news-date">2026.10.11</time><span class="tag tag-report">参加報告</span></div>
+<div><h3>東方紅楼夢 第22回に参加しました</h3><p>インテックス大阪で開催された東方紅楼夢に参加しました。大阪で遊びに来てくださった皆さま、ありがとうございました！</p><span class="space">スペース 6D / O-10a</span></div>
+</article>
+<article class="news-item reveal">
+<div class="news-meta"><time class="news-date">2026.10.04</time><span class="tag tag-report">参加報告</span></div>
+<div><h3>第十三回 博麗神社秋季例大祭に参加しました</h3><p>東京ビッグサイトで開催された秋季例大祭に参加しました。お立ち寄りいただいた皆さま、ありがとうございました！</p></div>
+</article>
+<article class="news-item reveal">
+<div class="news-meta"><time class="news-date">2026.08.30</time><span class="tag tag-report">参加報告</span></div>
+<div><h3>博麗神社例大祭 出張版 in 秩父に参加しました</h3><p>新作の玲瓏皿もご用意していました。遊びに来てくださった皆さま、ありがとうございました！</p></div>
+</article>
+<article class="news-item reveal">
+<div class="news-meta"><time class="news-date">2026.05.04</time><span class="tag tag-report">参加報告</span></div>
+<div><h3>第二十三回 博麗神社例大祭（春）に参加しました</h3><p>盗月窃月瓷坊として初参加となる博麗神社例大祭に参加いたしました。ご愛顧いただき、誠にありがとうございました。</p></div>
+</article>
+</div>
+</div>
+</section>
+<section class="section seigaiha">
+<div class="wrap">
+<div class="section-head"><div><p class="eyebrow">History</p><h2 class="section-title">活動の歩み</h2></div></div>
+<ol class="timeline">
+<li class="done reveal"><div class="when">2026.05.04<small>東京ビッグサイト</small></div><div class="what"><h4>第二十三回 博麗神社例大祭</h4><p>サークルとして初参加</p></div></li>
+<li class="done reveal"><div class="when">2026.08.30<small>秩父</small></div><div class="what"><h4>博麗神社例大祭 出張版 in 秩父</h4><p>新作・玲瓏皿を頒布</p></div></li>
+<li class="done reveal"><div class="when">2026.10.04<small>東京ビッグサイト</small></div><div class="what"><h4>第十三回 博麗神社秋季例大祭</h4></div></li>
+<li class="done reveal"><div class="when">2026.10.11<small>インテックス大阪</small></div><div class="what"><h4>東方紅楼夢 第22回</h4><p>スペース 6D / O-10a</p></div></li>
+<li class="upcoming reveal"><div class="when">2026.12.30<small>東京ビッグサイト</small></div><div class="what"><span class="tag tag-plan status">予定</span><h4>コミックマーケット109</h4><p>水曜日 東7ホール F-35a</p></div></li>
+<li class="upcoming reveal"><div class="when">2027 春</div><div class="what"><span class="tag tag-plan status">予定</span><h4>第二十四回 博麗神社例大祭</h4><p>サークル申込済み</p></div></li>
+</ol>
+</div>
+</section>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <a class="brand" href="index.html">
-        <img src="assets/img/logo.webp" alt="" width="42" height="42">
-        <span class="brand-name">「盗月」窃月瓷坊<small>nusumitsukishinoya</small></span>
-      </a>
-      <p>景徳鎮の伝統工芸 × 東方Project<br><a href="mailto:nusumitsukishinoya@gmail.com">nusumitsukishinoya@gmail.com</a></p>
-    </div>
-    <nav class="footer-nav" aria-label="フッター"><a href="index.html">ホーム</a><a href="syoukai.html">工芸紹介</a><a href="lineup.html">ラインナップ</a><a href="news.html">ニュース</a><a href="about.html">私たちについて</a><a href="odermade.html">オーダーメイド相談</a></nav>
-    <p class="copyright">© 2026 「盗月」窃月瓷坊 All rights reserved. ／ 本サークルは東方Projectの二次創作サークルです。</p>
-  </div>
+<div class="wrap">
+<div>
+<a class="brand" href="index.html">
+<img alt="" height="42" src="assets/img/logo.webp" width="42"/>
+<span class="brand-name">「盗月」窃月瓷坊<small>nusumitsukishinoya</small></span>
+</a>
+<p>景徳鎮の伝統工芸 × 東方Project<br/><a href="mailto:nusumitsukishinoya@gmail.com">nusumitsukishinoya@gmail.com</a></p>
+</div>
+<nav aria-label="フッター" class="footer-nav"><a href="index.html">ホーム</a><a href="syoukai.html">工芸紹介</a><a href="lineup.html">ラインナップ</a><a href="news.html">ニュース</a><a href="about.html">私たちについて</a><a href="odermade.html">オーダーメイド相談</a></nav>
+<p class="copyright">© 2026 「盗月」窃月瓷坊 All rights reserved. ／ 本サークルは東方Projectの二次創作サークルです。</p>
+</div>
 </footer>
-<script src="assets/site.js?v=20261209a"></script>
+<script src="assets/site.js?v=20261209b"></script>
 </body>
 </html>

@@ -37,3 +37,16 @@
     });
   });
 })();
+// 言語選択を記憶
+(function () {
+  document.querySelectorAll('.lang-menu a[data-lang]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('nsm-lang', a.getAttribute('data-lang')); } catch (e) {}
+    });
+  });
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.lang-switch[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute('open');
+    });
+  });
+})();

@@ -500,3 +500,35 @@ a.p-card:hover .p-img > img{transform:scale(1.04)}
   .chips::-webkit-scrollbar{display:none}
   .chip{flex:none}
 }
+
+/* ---------- Language switcher ---------- */
+.lang-switch{position:relative;margin-left:auto;margin-right:12px}
+.lang-switch summary{
+  list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  padding:7px 12px;border-radius:999px;border:1px solid rgba(33,64,143,.18);background:#fff;
+  font-size:.8rem;font-weight:700;letter-spacing:.04em;color:var(--cobalt-deep);white-space:nowrap;
+}
+.lang-switch summary::-webkit-details-marker{display:none}
+.lang-switch summary svg{width:16px;height:16px;fill:currentColor}
+.lang-switch[open] summary{border-color:var(--cobalt)}
+.lang-menu{
+  position:absolute;right:0;top:calc(100% + 8px);min-width:150px;z-index:60;
+  background:#fff;border:1px solid rgba(33,64,143,.14);border-radius:14px;box-shadow:var(--shadow);
+  padding:6px;display:flex;flex-direction:column;
+}
+.lang-menu a{padding:9px 12px;border-radius:10px;color:var(--ink);font-size:.9rem}
+.lang-menu a:hover{background:var(--cobalt-soft)}
+.lang-menu a[aria-current]{color:var(--cobalt);font-weight:700}
+.lang-menu a[aria-current]::after{content:" ✓"}
+.site-header .nav{margin-left:0}
+@media (max-width:860px){.lang-switch{margin-right:4px}.lang-switch summary span{display:none}.lang-switch summary{padding:8px}}
+@media (max-width:1100px) and (min-width:861px){.lang-switch summary span{display:none}.lang-switch summary{padding:8px}}
+
+/* ---------- Per-language fonts ---------- */
+html[lang="zh-CN"]{--serif:"Noto Serif SC","Songti SC","SimSun",serif;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+html[lang="zh-TW"]{--serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+html[lang="ko"]{--serif:"Noto Serif KR","AppleMyungjo","Batang",serif;--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+html[lang="ko"] body,html[lang="en"] body{word-break:keep-all;overflow-wrap:anywhere}
+html[lang="en"] .hero h1,html[lang="en"] .brand-name{letter-spacing:.04em}
+/* keep brand name in Japanese font everywhere */
+.brand-name,.hero h1{font-family:"Shippori Mincho B1",var(--serif)}
