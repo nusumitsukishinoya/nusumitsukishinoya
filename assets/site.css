@@ -4,6 +4,7 @@
    ========================================================= */
 
 :root{
+  --seigaiha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='none' stroke='%2321408F' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M0 40a40 40 0 0 1 80 0M10 40a30 30 0 0 1 60 0M20 40a20 20 0 0 1 40 0M30 40a10 10 0 0 1 20 0'/%3E%3Cpath d='M-40 20a40 40 0 0 1 80 0M-30 20a30 30 0 0 1 60 0M-20 20a20 20 0 0 1 40 0M-10 20a10 10 0 0 1 20 0M40 20a40 40 0 0 1 80 0M50 20a30 30 0 0 1 60 0M60 20a20 20 0 0 1 40 0M70 20a10 10 0 0 1 20 0'/%3E%3C/g%3E%3C/svg%3E");
   --porcelain:#F6F4EE;
   --paper:#FCFBF8;
   --cobalt:#21408F;
@@ -33,7 +34,7 @@ body{
   font-size:16px;
   line-height:1.9;
   color:var(--ink);
-  background:var(--porcelain);
+  background:var(--porcelain) url("img/tile.svg") 0 0/360px 360px;
   letter-spacing:.02em;
 }
 img{max-width:100%;display:block}
@@ -51,6 +52,7 @@ p{margin:0}
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='none' stroke='%2321408F' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M0 40a40 40 0 0 1 80 0M10 40a30 30 0 0 1 60 0M20 40a20 20 0 0 1 40 0M30 40a10 10 0 0 1 20 0'/%3E%3Cpath d='M-40 20a40 40 0 0 1 80 0M-30 20a30 30 0 0 1 60 0M-20 20a20 20 0 0 1 40 0M-10 20a10 10 0 0 1 20 0M40 20a40 40 0 0 1 80 0M50 20a30 30 0 0 1 60 0M60 20a20 20 0 0 1 40 0M70 20a10 10 0 0 1 20 0'/%3E%3C/g%3E%3C/svg%3E");
   background-size:80px 40px;
 }
+.seigaiha{background-image:url("img/tile.svg"),var(--seigaiha);background-size:360px 360px,80px 40px;background-position:180px 120px,0 0}
 
 /* ---------- Header ---------- */
 .site-header{
@@ -388,3 +390,67 @@ p{margin:0}
 .teaser-body .catch{font-family:var(--serif);color:var(--vermilion);margin-top:8px;letter-spacing:.08em}
 .teaser-body .tag{align-self:flex-start;margin-top:22px}
 @media (max-width:860px){.teaser{grid-template-columns:1fr}.teaser-body{padding:28px 24px 32px}}
+
+/* =========================================================
+   Ornaments — 青花 × 東方
+   ========================================================= */
+.fret-band{height:24px;background:url("img/fret.svg") repeat-x 0 0/24px 24px;opacity:.9}
+.fret-band.gold{background-image:url("img/fret-gold.svg")}
+
+.hero{isolation:isolate}
+.hero-orn{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.hero-orn .mandala{
+  position:absolute;width:980px;height:980px;right:-250px;top:50%;margin-top:-490px;
+  background:url("img/mandala.svg") center/contain no-repeat;opacity:.55;
+  animation:spin 160s linear infinite;
+}
+.hero-orn .mandala.small{width:420px;height:420px;left:-170px;right:auto;top:auto;bottom:-170px;margin:0;opacity:.35;animation-direction:reverse;animation-duration:120s}
+.float{position:absolute;background:center/contain no-repeat;animation:drift 14s ease-in-out infinite}
+.float.cloud{background-image:url("img/cloud.svg");width:150px;height:72px;opacity:.28}
+.float.yy{background-image:url("img/yinyang.svg");width:34px;height:34px;opacity:.5;animation-name:bob}
+.float.c1{left:44%;top:9%}
+.float.c2{left:3%;bottom:14%;width:110px;height:54px;animation-delay:-5s}
+.float.c3{right:4%;bottom:6%;width:120px;height:58px;animation-delay:-9s}
+.float.y1{left:39%;bottom:16%;animation-delay:-3s}
+.float.y2{right:31%;top:6%;width:24px;height:24px;animation-delay:-7s}
+.hero > .fret-band{position:absolute;left:0;right:0;bottom:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(18px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(180deg)}}
+@media (max-width:860px){
+  .hero-orn .mandala{width:640px;height:640px;right:-260px;top:-80px;margin-top:0;opacity:.4}
+  .float.c1{left:auto;right:4%;top:3%;bottom:auto;width:100px;height:48px}
+  .float.c2{display:none}
+  .float.y1{left:auto;right:10%;bottom:8%}
+}
+
+.page-hero{position:relative;overflow:hidden;isolation:isolate}
+.page-hero::after{
+  content:"";position:absolute;z-index:-1;width:620px;height:620px;right:-180px;top:50%;margin-top:-310px;
+  background:url("img/mandala.svg") center/contain no-repeat;opacity:.45;
+  animation:spin 160s linear infinite;
+}
+.page-hero::before{
+  content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:24px;
+  background:url("img/fret.svg") repeat-x 0 0/24px 24px;
+}
+@media (max-width:640px){.page-hero::after{width:420px;height:420px;right:-200px;margin-top:-210px}}
+
+.band{isolation:isolate}
+.band::after{
+  content:"";position:absolute;z-index:0;width:760px;height:760px;right:-220px;top:50%;margin-top:-380px;
+  background:url("img/mandala-gold.svg") center/contain no-repeat;opacity:.35;pointer-events:none;
+  animation:spin 200s linear infinite reverse;
+}
+.band > .wrap{z-index:1}
+.band::before{z-index:0}
+
+.site-footer{position:relative}
+.site-footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:24px;background:url("img/fret.svg") repeat-x 0 0/24px 24px;opacity:.7}
+.site-footer{padding-top:72px}
+
+.section-title.orn{display:inline-flex;align-items:center;gap:14px}
+
+@media (prefers-reduced-motion:reduce){
+  .hero-orn .mandala,.page-hero::after,.band::after,.float{animation:none}
+}
