@@ -1,220 +1,126 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <title>HOME - 窃月瓷坊</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私たちについて | 「盗月」窃月瓷坊</title>
+<meta name="description" content="景徳鎮伝統工芸 × 東方Project。「盗月」窃月瓷坊のサークル紹介。">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="canonical" href="https://nusumitsukishinoya.github.io/nusumitsukishinoya/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="「盗月」窃月瓷坊">
+<meta property="og:title" content="私たちについて | 「盗月」窃月瓷坊">
+<meta property="og:description" content="景徳鎮伝統工芸 × 東方Project。「盗月」窃月瓷坊のサークル紹介。">
+<meta property="og:image" content="https://nusumitsukishinoya.github.io/nusumitsukishinoya/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@nusumitsuki">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<!-- ========== 顶部导航栏（页面最上方，所有页面共用） ========== -->
-<header class="header">
-  <!-- 左上角：网站 / 社团名称 LOGO -->
-  <div class="logo">
-     <img src="nusumituki/logo.jpg" alt="logo" class="logo-img">
-  <span>「盗月」窃月瓷坊</span>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.webp" alt="" width="42" height="42">
+      <span class="brand-name">「盗月」窃月瓷坊<small>nusumitsukishinoya</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav">
+      <a href="index.html">ホーム</a>
+      <a href="syoukai.html">工芸紹介</a>
+      <a href="news.html">ニュース</a>
+      <a href="about.html" aria-current="page">私たちについて</a>
+      <a class="nav-cta" href="odermade.html">オーダーメイド相談</a>
+    </nav>
   </div>
-
-  <!-- 右上角：页面导航按钮 -->
-  <nav class="nav">
-    <a href="home.html">ホーム　　</a>
-    <a href="syoukai.html">工芸紹介　　</a>
-    <a href="news.html">ニュース　　</a>
-    <a href="odermade.html">オーダーメイド　　</a>
-    <a href="about.html">私たちについて　　</a>
-    
-  </nav>
 </header>
 
-<title>盗月窃月瓷坊 - サークル紹介</title>
-
-<style>
-body{
-    margin:0;
-    font-family:"Noto Sans JP","Helvetica Neue",Arial,sans-serif;
-    font-weight:500;
-    line-height:1.8;
-    color:#333;
-    background:#fafafa;
-}
-
-header{
-    background:#fff;
-    padding:80px 20px;
-    text-align:center;
-    border-bottom:1px solid #ddd;
-}
-
-header h1{
-    font-size:42px;
-    margin-bottom:10px;
-}
-
-header p{
-    color:#666;
-}
-
-section{
-    max-width:1000px;
-    margin:auto;
-    padding:60px 20px;
-}
-
-h2{
-    border-left:5px solid #555;
-    padding-left:15px;
-    margin-bottom:30px;
-}
-
-.card{
-    background:white;
-    padding:30px;
-    margin-bottom:20px;
-    border-radius:10px;
-    box-shadow:0 2px 10px rgba(0,0,0,0.05);
-}
-
-.member{
-    display:flex;
-    gap:20px;
-    align-items:center;
-}
-
-.member img{
-    width:120px;
-    height:120px;
-    border-radius:50%;
-    object-fit:cover;
-    background:#ddd;
-}
-
-footer{
-    text-align:center;
-    padding:40px;
-    color:#777;
-    border-top:1px solid #ddd;
-}
-</style>
-
-</head>
-<body>
-
-<header>
-    <h1 class="non-home-title">「盗月」窃月瓷坊</h1>
-    <p>景徳鎮伝統工芸 × 東方Project</p>
-</header>
-
-
-<section>
-
-    <h2>活動内容</h2>
-
-    <div class="card">
-        <ul>
-            <li>東方Project関連陶磁器グッズ制作</li>
-            <li>玲瓏瓷・温変釉など特殊工芸商品の企画</li>
-            <li>イベント頒布・通販運営</li>
-            <li>オーダーメイド陶磁器製作</li>
-        </ul>
+<main>
+  <section class="page-hero seigaiha">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h1>私たちについて</h1>
+      <p>景徳鎮伝統工芸 × 東方Project。千年の磁器の都の技法で、幻想郷のキャラクターたちを器に描いています。</p>
     </div>
+  </section>
 
-</section>
-
-<section>
-
-    <h2>景徳鎮とのつながり</h2>
-
-    <div class="card">
-        <p>
-        景徳鎮は1000年以上の歴史を持つ中国最大級の陶磁器産地です。
-        「磁器の都」として知られ、現在も数多くの職人や芸術家が活動しています。
-        </p>
-
-        <p>
-        当サークルでは景徳鎮現地の工房と協力し、
-        伝統技法を活かした作品制作を行っています。
-        </p>
-
-        <p style="margin-top:18px; color:#777; font-size:0.92rem; line-height:1.7;">
-        景德镇とは：<a href="https://touji-gvm.com/jingdezhen/" target="_blank" rel="noopener" style="color:#5566aa; text-decoration:underline;">https://touji-gvm.com/jingdezhen/</a><br>
-        有田焼との繋がり：<a href="https://www.arita.jp/aritaware/" target="_blank" rel="noopener" style="color:#5566aa; text-decoration:underline;">https://www.arita.jp/aritaware/</a><br>
-        憧れの陶磁器の都、景徳鎮へ：<a href="https://wellbeingtokyo-shop.com/blog/column/%E6%86%A7%E3%82%8C%E3%81%AE%E9%99%B6%E7%A3%81%E5%99%A8%E3%81%AE%E9%83%BD%E3%80%81%E6%99%AF%E5%BE%B3%E9%8E%AE%E3%81%B8/" target="_blank" rel="noopener" style="color:#5566aa; text-decoration:underline;">https://www.arita.jp/aritaware/</a>
-        </p>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Activity</p><h2 class="section-title">活動内容</h2></div></div>
+      <ul class="activity-list reveal">
+        <li>東方Project関連陶磁器グッズ制作</li>
+        <li>玲瓏瓷・温変釉など特殊工芸商品の企画</li>
+        <li>イベント頒布・通販運営</li>
+        <li>オーダーメイド陶磁器製作</li>
+      </ul>
     </div>
+  </section>
 
-</section>
-
-<section>
-
-    <h2>技術監修</h2>
-
-    <div class="card">
-        <p>
-        景徳鎮陶瓷大学関係者による技術協力のもと、
-        伝統工芸技術と現代デザインを融合した作品づくりを行っています。
-        </p>
-        <p style="margin-top:18px; color:#777; font-size:0.92rem; line-height:1.7;">景徳鎮陶磁大学は、中国で唯一「陶磁」を冠した大学です。陶磁芸術・陶磁デザイン・セラミックス工学の分野で非常に高い評価を受けています。中国の陶磁器業界では有名な大学の一つです。</p>
-    </div>
-
-</section>
-
-<section>
-
-    <h2>サークルメンバー</h2>
-
-    <div class="card member">
-        <img src="nusumituki/moyan.png" alt="moyan">
-        <div>
-            <h3>moyan（モウエン）</h3>
-            <p><strong>代表・デザイン</strong></p>
-            <p>事務、広報、販売、物流管理。</p>
+  <section class="section seigaiha">
+    <div class="wrap two-col">
+      <div class="prose-card reveal">
+        <p class="eyebrow">Jingdezhen</p>
+        <h2 class="section-title" style="margin-bottom:20px">景徳鎮とのつながり</h2>
+        <p>景徳鎮は1000年以上の歴史を持つ中国最大級の陶磁器産地です。「磁器の都」として知られ、現在も数多くの職人や芸術家が活動しています。</p>
+        <p>当サークルでは景徳鎮現地の工房と協力し、伝統技法を活かした作品制作を行っています。</p>
+        <div class="refs">
+          参考：<a href="https://touji-gvm.com/jingdezhen/" target="_blank" rel="noopener">景徳鎮とは</a> ／
+          <a href="https://www.arita.jp/aritaware/" target="_blank" rel="noopener">有田焼との繋がり</a> ／
+          <a href="https://wellbeingtokyo-shop.com/blog/column/%E6%86%A7%E3%82%8C%E3%81%AE%E9%99%B6%E7%A3%81%E5%99%A8%E3%81%AE%E9%83%BD%E3%80%81%E6%99%AF%E5%BE%B3%E9%8E%AE%E3%81%B8/" target="_blank" rel="noopener">憧れの陶磁器の都、景徳鎮へ</a>
         </div>
+      </div>
+      <div class="prose-card reveal">
+        <p class="eyebrow">Supervision</p>
+        <h2 class="section-title" style="margin-bottom:20px">技術監修</h2>
+        <p>景徳鎮陶瓷大学関係者による技術協力のもと、伝統工芸技術と現代デザインを融合した作品づくりを行っています。</p>
+        <div class="refs">景徳鎮陶磁大学は、中国で唯一「陶磁」を冠した大学です。陶磁芸術・陶磁デザイン・セラミックス工学の分野で非常に高い評価を受けており、中国の陶磁器業界では有名な大学の一つです。</div>
+      </div>
     </div>
+  </section>
 
-    <div class="card member">
-        <img src="nusumituki/member2.jpg" alt="構わん神子">
-        <div>
-            <h3>構わん神子</h3>
-            <p><strong>技術担当</strong></p>
-            <p>システム開発、技術監督。</p>
-        </div>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Members</p><h2 class="section-title">サークルメンバー</h2></div></div>
+      <div class="members">
+        <div class="member reveal"><div class="avatar"><img src="assets/img/member-moyan.webp" alt=""></div><div><h3>moyan（モウエン）</h3><p class="role">代表・デザイン</p><p>事務、広報、販売、物流管理。</p></div></div>
+        <div class="member reveal"><div class="avatar">構</div><div><h3>構わん神子</h3><p class="role">技術担当</p><p>システム開発、技術監督。</p></div></div>
+        <div class="member reveal"><div class="avatar">笹</div><div><h3>笹木明</h3><p class="role">運営サブ・美術・デザイン</p><p>運営業務のサポート、グラフィックデザイン、美術企画。</p></div></div>
+        <div class="member reveal"><div class="avatar"><img src="assets/img/member-yan.webp" alt=""></div><div><h3>嫣（えん）</h3><p class="role">美術監督・デザイン監督・美術担当</p><p>全体的な美術方向性の決定、デザイン監督、美術イラスト制作および景徳鎮工房との技術連携を担当。</p></div></div>
+        <div class="member reveal"><div class="avatar">m</div><div><h3>mujihe</h3><p class="role">倉庫・在庫管理</p><p>作品の在庫管理、出荷までの流れをスムーズにします。</p></div></div>
+      </div>
     </div>
+  </section>
 
-    <div class="card member">
-        <img src="nusumituki/member3.jpg" alt="笹木明">
-        <div>
-            <h3>笹木明</h3>
-            <p><strong>運営サブ・美術・デザイン</strong></p>
-            <p>運営業務のサポート、グラフィックデザイン、美術企画。</p>
-        </div>
+  <section class="section band">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2 class="section-title">お問い合わせ</h2>
+      <p class="section-lead">イベント・コラボ・取材などのご連絡は <a href="mailto:nusumitsukishinoya@gmail.com" style="color:var(--gold-soft)">nusumitsukishinoya@gmail.com</a> まで。</p>
+      <div class="sns-row">
+        <a href="https://x.com/nusumitsuki" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg>X（Twitter）</a>
+        <a href="https://www.youtube.com/@nusumitsukishinoya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>YouTube</a>
+        <a href="https://sp.nicovideo.jp/user/142543146" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 1.6 12 6.1l4.6-4.5 1.2 1.2-3.3 3.3H20a3 3 0 0 1 3 3v9.8a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V9.1a3 3 0 0 1 3-3h5.5L6.2 2.8l1.2-1.2ZM4 8.4a.8.8 0 0 0-.8.7v9.8c0 .4.4.8.8.8h16c.4 0 .8-.4.8-.8V9.1a.8.8 0 0 0-.8-.7H4Z"/></svg>ニコニコ</a>
+      </div>
     </div>
-
-    <div class="card member">
-        <img src="nusumituki\yan.jpg" alt="嫣">
-        <div>
-            <h3>嫣（えん）</h3>
-            <p><strong>美術監督・デザイン監督・美術担当</strong></p>
-            <p>全体的な美術方向性の決定、デザイン監督、美術イラスト制作および景徳鎮工房との技術連携を担当。</p>
-        </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.webp" alt="" width="42" height="42">
+        <span class="brand-name">「盗月」窃月瓷坊<small>nusumitsukishinoya</small></span>
+      </a>
+      <p>景徳鎮の伝統工芸 × 東方Project<br><a href="mailto:nusumitsukishinoya@gmail.com">nusumitsukishinoya@gmail.com</a></p>
     </div>
-
-    <div class="card member">
-        <img src="nusumituki/member5.jpg" alt="mujihe">
-        <div>
-            <h3>mujihe</h3>
-            <p><strong>倉庫・在庫管理</strong></p>
-            <p>作品の在庫管理、出荷までの流れをスムーズにします。</p>
-        </div>
-    </div>
-
-</section>
-
-<footer>
-    © 「盗月」窃月瓷坊
+    <nav class="footer-nav" aria-label="フッター"><a href="index.html">ホーム</a><a href="syoukai.html">工芸紹介</a><a href="news.html">ニュース</a><a href="about.html">私たちについて</a><a href="odermade.html">オーダーメイド相談</a></nav>
+    <p class="copyright">© 2026 「盗月」窃月瓷坊 All rights reserved. ／ 本サークルは東方Projectの二次創作サークルです。</p>
+  </div>
 </footer>
-
+<script src="assets/site.js"></script>
 </body>
 </html>

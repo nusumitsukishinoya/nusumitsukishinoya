@@ -1,43 +1,32 @@
 # 「盗月」窃月瓷坊
 
-景徳鎮の伝統工芸 × 東方Project のオリジナル陶磁器グッズ制作サークルの公式ウェブサイト
+景徳鎮の伝統工芸 × 東方Project のオリジナル陶磁器グッズ制作サークルの公式ウェブサイト。
 
-## 🏠 ページ構成
+公開URL：https://nusumitsukishinoya.github.io/nusumitsukishinoya/
 
-- **ホーム (home.html)** - サークル紹介、購入リンク、最新情報
-- **工芸紹介 (syoukai.html)** - 代表的な工芸と作品
-- **ニュース速報 (news.html)** - イベント情報と新商品ニュース
-- **オーダーメイド相談 (odermade.html)** - カスタム制作相談フォーム
-- **私たちについて (about.html)** - サークル詳細情報
+## ページ構成
+- `index.html` … ホーム（次のイベント・お知らせ・工芸・ミニ皿・活動の歩み・購入/SNS）
+- `syoukai.html` … 工芸紹介
+- `news.html` … ニュース＋活動の歩み
+- `about.html` … 私たちについて（活動内容・景徳鎮・技術監修・メンバー）
+- `odermade.html` … オーダーメイド相談
+- `home.html` … 旧URL用（index.html へ自動で移動）
 
-## 🎨 技術
+## ファイル
+- `assets/site.css` … 全ページ共通のデザイン
+- `assets/site.js` … スマホ用メニュー・スクロール表示
+- `assets/img/` … Web用に軽量化した画像（WebP）
+- `nusumituki/` … 元画像（サイトでは未使用、保管用）
 
-- **フロントエンド**: HTML5, CSS3
-- **レスポンシブ対応**: モバイル・タブレット対応済み
-- **フォーム**: Formspree連携
+## 更新のしかた
+お知らせを追加するときは `news.html` の `<div class="news-list">` の一番上に、
+既存の `<article class="news-item">…</article>` を1つコピーして日付・タイトル・本文を書き換えてください。
+トップページ（`index.html`）のお知らせ欄・「NEXT EVENT」・「活動の歩み」も同じように書き換えます。
 
-## 🔗 公式リンク
-
-- [BOOTH](https://nusumitsuki.booth.pm/)
-- [Etsy](https://www.etsy.com/shop/nusumitsuki)
-- [Twitter/X](https://x.com/nusumitsuki)
-- [YouTube](https://www.youtube.com/@nusumitsukishinoya)
-- [ニコニコ](https://sp.nicovideo.jp/user/142543146)
-
-## 📝 ローカル開発
-
-任意のHTMLサーバーで実行可能:
-
-```bash
-# Python 3
-python -m http.server 8000
-
-# Python 2
-python -m SimpleHTTPServer 8000
+## ローカル確認
 ```
-
-ブラウザで `http://localhost:8000` を開く
-
-## 📄 ライセンス
+python -m http.server 8000
+```
+ブラウザで http://localhost:8000 を開く
 
 Copyright © 2026 盗月窃月瓷坊 All rights reserved.
